@@ -1,4 +1,8 @@
-Monitoring pods in a Kubernetes environment can be tedious because new pods are routinely created and the names are unpredictable. Here are some scripts for monitoring the activity of pods associated with a cron job and a deployment.
+Monitoring pods in a Kubernetes environment can be tedious because new pods are routinely created and the names are unpredictable. 
+
+CloudWatch and the Kubernetes UI are always options, but they have certain drawbacks.
+
+Here are some scripts for monitoring the activity of pods associated with a cron job and a deployment from the command line.
 
 
 ## Prerequisites
