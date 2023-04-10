@@ -1,0 +1,27 @@
+Monitoring pods in a Kubernetes environment can be tedious because new pods are routinely created and the names are unpredictable. Here are some scripts for monitoring the activity of pods associated with a cron job and a deployment.
+
+
+## Prerequisites
+
+Install `kubectl` and configure it to work with your Kubernetes instance. 
+
+
+## Stream all pods associated with a cron job
+
+1. Download [this script](https://github.com/wcmc-its/ReCiter-CDK/blob/master/files/streamLogsCronJob.sh).
+2. Update privileges: `chmod +x streamLogsCronJob.sh`.
+3. Update file with correct `CRONJOB_NAME` and `NAMESPACE`.
+4. Execute: `./streamLogsCronJob.sh`
+
+
+
+
+## Stream pods associated with a deployment
+
+
+1. Download [this script](https://github.com/wcmc-its/ReCiter-CDK/blob/master/files/streamLogsDeployment.sh).
+2. Update privileges: `chmod +x streamLogsCronJob.sh`.
+3. Update file with correct `DEPLOYMENT_NAME` and `NAMESPACE`.
+4. Execute: `./streamLogsDeployment.sh`
+
+
