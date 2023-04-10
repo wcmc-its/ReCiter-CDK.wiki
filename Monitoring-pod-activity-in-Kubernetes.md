@@ -10,7 +10,7 @@ Here are some scripts for monitoring the activity of pods associated with a cron
 Install `kubectl` and configure it to work with your Kubernetes instance. 
 
 
-## Stream all pods associated with a cron job
+## Stream all active pods associated with a cron job
 
 1. Download [this script](https://github.com/wcmc-its/ReCiter-CDK/blob/master/files/streamLogsCronJob.sh).
 2. Update privileges: `chmod +x streamLogsCronJob.sh`.
@@ -20,7 +20,7 @@ Install `kubectl` and configure it to work with your Kubernetes instance.
 
 
 
-## Stream pods associated with a deployment
+## Stream all active pods associated with a deployment
 
 
 1. Download [this script](https://github.com/wcmc-its/ReCiter-CDK/blob/master/files/streamLogsDeployment.sh).
