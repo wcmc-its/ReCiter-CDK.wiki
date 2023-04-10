@@ -24,7 +24,7 @@ Install `kubectl` and configure it to work with your Kubernetes instance.
 
 
 1. Download [this script](https://github.com/wcmc-its/ReCiter-CDK/blob/master/files/streamLogsDeployment.sh).
-2. Update privileges: `chmod +x streamLogsCronJob.sh`.
+2. Update privileges: `chmod +x streamLogsDeployment.sh`.
 3. Update file with correct `DEPLOYMENT_NAME` and `NAMESPACE`.
 4. Execute: `./streamLogsDeployment.sh`
 
